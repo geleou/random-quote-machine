@@ -1,0 +1,66 @@
+/* Import Google Fonts if you want to keep Raleway */
+@import url('https://fonts.googleapis.com/css?family=Raleway:400,500');
+
+body {
+  background-color: #333;
+  color: #333;
+  font-family: 'Raleway', sans-serif;
+  visibility: visible; /* Show immediately */
+}
+
+.btn, .btn.btn-primary, .btn.btn-outline-primary {
+  background-color: #fff;
+  color: #fff;
+  border: none;
+}
+
+.footer {
+  color: #fff;
+  font-size: 0.8em;
+  padding-top: 5px;
+}
+.footer a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.quote-box {
+  background-color: #fff;
+  border: 2px solid #fff;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 2rem;
+  max-width: 600px;
+}
+
+#quote-box .quote-text i {
+  font-size: 1em;
+  margin-right: 10px;
+  margin-top: 4px;
+}
+
+.quote-text {
+  text-align: center;
+  font-size: 1.5rem;
+  max-width: 500px; /* optional: constrain width */
+  line-height: 1.4;
+}
+
+#buttons i {
+  color: #fff;
+}
+
+#buttons a {
+  border: none;
+}
+
+#buttons a:hover, button:hover {
+  opacity: 0.9;
+}
+
+.quote-author {
+  font-size: 1.3rem;
+  margin-top: 10px;
+  text-align: right;
+}

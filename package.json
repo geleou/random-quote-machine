@@ -1,0 +1,10 @@
+{
+  "name": "random-quote-machine",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "script.js",
+  "scripts": {
+    "start": "node testScript.js"
+  }
+}
+
